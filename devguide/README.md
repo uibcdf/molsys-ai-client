@@ -1,5 +1,8 @@
 # MolSys-AI Client Development Guide
 
+[Issue tracking](ISSUE_TRACKING.md) records the internal tracker,
+GitHub issue mappings and recovery status.
+
 ## Mission
 
 `molsys-ai-client` is the typed transport SDK for remote MolSys-AI services.
